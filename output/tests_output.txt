@@ -1,0 +1,48 @@
+--- Нормальна робота ---
+[OK]   2 + 3 -> 5.0 (очікувалось 5.0)
+[OK]   -2.5 + 1 -> -1.5 (очікувалось -1.5)
+[OK]   10 - 4 -> 6.0 (очікувалось 6.0)
+[OK]   6 * 7 -> 42.0 (очікувалось 42.0)
+[OK]   10 / 4 -> 2.5 (очікувалось 2.5)
+[OK]   sqrt(16) -> 4.0 (очікувалось 4.0)
+[OK]   sqrt(0) -> 0.0 (очікувалось 0.0)
+
+--- Ділення на нуль (ArithmeticException) ---
+[OK]   5 / 0 -> ArithmeticException: ділення на нуль неможливо!
+[OK]   0 / 0 -> ArithmeticException: ділення на нуль неможливо!
+[OK]   -3 / 0.0 -> ArithmeticException: ділення на нуль неможливо!
+[OK]   5 / -0.0 -> ArithmeticException: ділення на нуль неможливо!
+
+--- Власне виключення InvalidInputException ---
+[OK]   add(NaN, 1) -> InvalidInputException: аргумент не є числом (NaN).
+[OK]   subtract(1, NaN) -> InvalidInputException: аргумент не є числом (NaN).
+[OK]   multiply(NaN, NaN) -> InvalidInputException: аргумент не є числом (NaN).
+[OK]   divide(NaN, 2) -> InvalidInputException: аргумент не є числом (NaN).
+[OK]   add(Infinity, 1) -> InvalidInputException: аргумент є нескінченністю (Infinity).
+[OK]   divide(1, -Infinity) -> InvalidInputException: аргумент є нескінченністю (Infinity).
+[OK]   sqrt(-4) -> InvalidInputException: квадратний корінь з від'ємного числа (-4.0) не існує.
+[OK]   sqrt(NaN) -> InvalidInputException: аргумент не є числом (NaN).
+
+--- Переповнення результату ---
+[OK]   1e308 * 10 -> ArithmeticException: переповнення: результат виходить за межі double.
+[OK]   MAX_VALUE + MAX_VALUE -> ArithmeticException: переповнення: результат виходить за межі double.
+
+--- Невірні вхідні дані: рядки замість чисел ---
+[OK]   parseNumber("abc") -> NumberFormatException: «abc» не є числом. Введіть число.
+[OK]   parseNumber("") -> NumberFormatException: «» не є числом. Введіть число.
+[OK]   parseNumber("12abc") -> NumberFormatException: «12abc» не є числом. Введіть число.
+[OK]   parseNumber("1,5") -> 1.5 (очікувалось 1.5)
+[OK]   parseNumber(" 7 ") -> 7.0 (очікувалось 7.0)
+
+--- Наскрізні тести Main (імітація введення) ---
+[OK]   ввід 10, 0, /  -> повідомлення про ділення на нуль + finally
+[OK]   ввід abc  -> повідомлення, що це не число + finally
+[OK]   ввід 5, xyz  -> помилка для другого числа
+[OK]   ввід -9, 0, sqrt  -> InvalidInputException
+[OK]   ввід NaN, 1, +  -> InvalidInputException
+[OK]   ввід 1, 2, ^  -> невідома операція (InvalidInputException)
+[OK]   ввід 6, 3, /  -> Результат: 2
+[OK]   два запити поспіль -> два результати і два повідомлення finally
+[OK]   порожній ввід (EOF) -> програма коректно завершується
+
+Підсумок: пройдено 35, провалено 0

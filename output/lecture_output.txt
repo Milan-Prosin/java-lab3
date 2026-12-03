@@ -1,0 +1,190 @@
+===== Slide3Demo (слайд 3) =====
+Помилка: некоректний індекс масиву.
+(код завершення: 0)
+
+===== Slide6Demo (слайд 6) =====
+Помилка: некоректний формат даних. Введіть число.
+(код завершення: 0)
+
+===== UniversityProcessor (слайд 7) =====
+Перед генерацією винятку.
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 8 out of bounds for length 5
+	at UniversityProcessor.main(UniversityProcessor.java:6)
+(код завершення: 1)
+
+===== StudentMarksProcessor (слайд 8) =====
+Результат: 50 / 10 = 5
+Ділення на нуль неможливо!
+Результат: 100 / 25 = 4
+Результат: 0 / 100 = 0
+Результат: 85 / 5 = 17
+(код завершення: 0)
+
+===== UniversityReport (слайд 9) =====
+10 / 2 = 5
+Виникла помилка: / by zero
+30 / 5 = 6
+Виникла помилка: / by zero
+50 / 10 = 5
+(код завершення: 0)
+
+===== ExamGrading (слайд 10) =====
+10 / 2 = 5
+Ділення на нуль неможливо!
+30 / 5 = 6
+Ділення на нуль неможливо!
+50 / 10 = 5
+(код завершення: 0)
+
+===== UniversityExam (слайд 11) =====
+Перед оператором throw.
+Виняток перехоплено: Помилка в обчисленнях!
+Після блоку try/catch.
+(код завершення: 0)
+
+===== UniversityProcessing (слайд 12) =====
+10 / 2 = 5
+Ділення на нуль неможливо!
+30 / 5 = 6
+Ділення на нуль неможливо!
+50 / 10 = 5
+(код завершення: 0)
+
+===== StudentRecordSystem (слайд 13) =====
+Перед обробкою даних студентів.
+Стандартне повідомлення: 
+java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 3
+
+Трасування стека: 
+java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 3
+	at StudentRecordSystem.processStudentData(StudentRecordSystem.java:6)
+	at StudentRecordSystem.main(StudentRecordSystem.java:12)
+Після обробки винятку.
+(код завершення: 0)
+
+===== UseFinally (слайд 14) =====
+Помилка при доступі до бази даних.
+З'єднання з базою даних закрито.
+(код завершення: 0)
+
+===== DatabaseManager (слайд 15) =====
+Помилка підключення до бази даних.
+(код завершення: 0)
+
+===== MultiCatchExample (слайд 16) =====
+Перехоплено виключення: java.lang.ArithmeticException: / by zero
+Завершення роботи програми.
+(код завершення: 0)
+
+===== NestedExceptionExample (слайд 19) =====
+Основна причина: java.lang.ArithmeticException: / by zero
+(код завершення: 0)
+
+===== CustomExceptDemo (слайд 20) =====
+4 / 2 = 2
+Виняток: java.lang.ArithmeticException: / by zero
+Результат 15 / 4 не є цілим числом.
+32 / 4 = 8
+64 / 8 = 8
+(код завершення: 0)
+
+===== ReadBytes (слайд 27) =====
+Введіть кілька символів:
+Java lesson
+Ви ввели: Java lesso
+
+===== WriteDemo (слайд 28) =====
+X
+(код завершення: 0)
+
+===== FileCopyDemo (слайд 29) =====
+(код завершення: 0)
+
+----- вміст destination.txt після FileCopyDemo -----
+Hello from source.txt
+Second line of the file
+
+===== ShowFile source.txt (слайд 30) =====
+Hello from source.txt
+Second line of the file
+(код завершення: 0)
+
+===== ShowFile missing.txt (слайд 30, файл відсутній) =====
+Файл не знайдено.
+(код завершення: 0)
+
+===== ShowFile без аргументів (слайд 30) =====
+Використання: ShowFile ім'я-файлу
+(код завершення: 0)
+
+===== CopyFile source.txt copy.txt (слайд 31) =====
+(код завершення: 0)
+
+===== ShowFile copy.txt (перевірка результату CopyFile) =====
+Hello from source.txt
+Second line of the file
+(код завершення: 0)
+
+===== TryWithResourcesDemo (слайд 32) =====
+Hello from source.txt
+Second line of the file
+(код завершення: 0)
+
+===== ReadChars (слайд 39) =====
+Вводите символи; для виходу введіть крапку.
+ab.
+a
+b
+.
+
+===== ReadLines (слайд 40) =====
+Вводите строки текста.
+Для завершення введіть 'stop'.
+hello
+hello
+Java
+Java
+stop
+stop
+
+===== PrintWriterDemo (слайд 41) =====
+Використання PrintWriter.
+10
+123.65
+10 + 123.65 дорівнює 133.65
+(код завершення: 0)
+
+===== StudentInfoSaver (слайд 43) =====
+Введіть ім'я студента (stop для завершення): Іваненко Іван
+Введіть ім'я студента (stop для завершення): Петренко Петро
+Введіть ім'я студента (stop для завершення): stop
+
+===== StudentInfoReader (слайд 44) =====
+Іваненко Іван
+Петренко Петро
+(код завершення: 0)
+
+===== AvgNums, коректні числа (слайд 45) =====
+Скільки чисел ви будете вводити: 3
+Введіть 3 чисел.
+10
+20
+30.5
+Середнє значення: 20.166666666666668
+
+===== AvgNums, некоректне число (слайд 45) =====
+Скільки чисел ви будете вводити: 2
+Введіть 2 чисел.
+10
+abc
+Недопустимий формат.
+Середнє значення: 5.0
+
+===== ScannerExample, ціле число (слайд 46) =====
+Введіть ціле число: 42
+Ви ввели: 42
+
+===== ScannerExample, не число (слайд 46) =====
+Введіть ціле число: abc
+Введене значення не є цілим числом.
+

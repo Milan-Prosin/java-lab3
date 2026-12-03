@@ -1,0 +1,2 @@
+Hello from source.txt
+Second line of the file
